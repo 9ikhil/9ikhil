@@ -33,7 +33,9 @@
 ![Generative AI](https://img.shields.io/badge/Generative_AI-0d1117?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini_API-0d1117?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-0d1117?style=for-the-badge)
+![Deep-Agents](https://img.shields.io/badge/Deep_Agents-0d1117?style=for-the-badge)
+
 
 ### ☁️ Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonaws)
